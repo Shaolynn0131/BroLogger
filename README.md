@@ -1,38 +1,41 @@
 # BroLogger
 
-**BroLogger** is a simple, offline-first workout logger for Android. Everything stays directly on your phone—no accounts, subscriptions, or internet connection required.
+Offline-first workout logger for Android built with React Native (Expo) and local SQLite. No accounts, no subscriptions, and no cloud sync—your training data stays on your device.
+
+## Download
+- **Latest version:** `v1.2.0`
+- **Platform:** Android (APK)
+- **Data storage:** 100% local
+
+### Installing or Updating on Android
+
+1. Download the `.apk` file from the latest GitHub Release.
+2. Open the downloaded file and allow **Install unknown apps** if prompted.
+3. **Updating from an older version?** Install the new APK *over* the existing app—do not uninstall first, or Android will clear your local workout database.
 
 ## Features
 
-- **100% Offline Storage:** Uses a local SQLite database so your workouts stay fast and private on your device.
-- **Muscles Worked Analytics:** Interactive Front & Back body heatmaps across 16 muscle regions with timeframe filters (`7 days` to `1 year` + Custom range) and weekly volume bars.
-- **Exercise Muscle Anatomy:** Preview **Primary** and **Secondary** muscles and form cues for any lift across History, Workout Details, the Exercise Picker, and active workouts.
-- **Per-Workout Muscle Map:** Open any completed workout to see the exact muscles trained in that session, with tappable muscle chips and exercise breakdowns.
-- **Profile Stats:** Track your total workouts and current streak at a glance.
-- **Built-in Rest Timer:** Quick presets (`60s`, `90s`, `120s`, `180s`) with sound and vibration alerts.
-- **Unit Toggle:** Switch anytime between `kg` and `lbs`.
-- **Backup & Restore:** Export and restore your workout data locally whenever you reinstall or switch phones.
+### Active Workout Logging
+- Live session timer, completed set counter, and working volume tracker
+- Workout-level and per-exercise notes, plus rest timer integration
+- Set type badges: Normal, Warm-up (`W`), Drop (`D`), and Failure (`F`)
+- Exact reps or rep range targets (`min–max`) with target and per-set RIR tracking
+- Live PR trophy banner during workouts and post-session PR detection (Heaviest Weight, Max Reps, Est. 1RM via Epley formula, and Best Set Volume)
 
-## Latest Update — v1.1.0
+### Built-In Gym Tools (`v1.2.0`)
+- **Warm-Up Set Generator:** Generates Quick (3), Standard (4), or Heavy (5) ramps with auto-detected bar presets, rounding step chips, and per-side plate previews. Sets are tagged `W` so they stay excluded from volume, PRs, and muscle analytics, and regenerating preserves any already-checked warm-ups.
+- **Plate Calculator:** Visual barbell sleeve breakdown for `kg` and `lbs` with bar weight presets, quick `±` nudges, toggleable available plates, and closest-achievable rounding warnings. Reachable from the workout top bar or any weighted exercise card.
+- **Reorder Exercises:** Move exercise cards up or down (`↑` / `↓`) mid-workout with order persisted in SQLite.
+- **Replace Exercise:** Swap an exercise in place while keeping card position and targets, pre-filtered to the same primary muscle group with a warning if sets are already checked off.
+- **Smart `PREV` Alignment:** Matches warm-up rows against previous warm-ups and working sets against previous working sets separately so inserting warm-ups never shifts your reference numbers.
 
-- Added the **Muscles Worked** view (`History → Muscles worked`) with Front & Back heatmaps, Custom date-range picker, and weekly volume breakdowns (`1.0` Primary / `0.5` Secondary; warm-ups and incomplete sets excluded).
-- Added the **Exercise Anatomy** popup to inspect target muscles and form cues from anywhere in the app, plus a collapsible muscle map inside completed workout details.
-- Improved exercise-to-muscle mapping for compound, bodyweight, special, and rear-delt/upper-back lifts.
-- Keeps full compatibility with `v1.0.0` backups—no database migration required.
+### Progress, Analytics & Library
+- **Exercise Progress History & Charts:** Tap any exercise to switch between **Anatomy** and **History**. Includes interactive SVG line charts (**Est. 1RM**, **Best Weight**, **Session Volume**, and **Max Reps**), timeframe filters (`1M`, `3M`, `6M`, `1Y`, `All`), all-time bests, and a full past-sessions log with set badges and notes.
+- **Muscle Anatomy & Heatmaps:** Front/back primary and secondary muscle highlights, form cues, and workout muscle coverage maps.
+- **Routines, Folders & History:** Organize workout routines into folders, track body weight entries, and browse past workouts.
+- **Built-In Exercise Library:** Covers Chest, Back, Shoulders, Biceps, Triceps, Forearms, Quads, Hamstrings, Glutes, Calves, and Abs with sub-categories, plus support for custom exercises.
+- **Local Settings:** Switch between `kg` and `lbs`, configure default rest duration, and toggle timer sound/vibration.
 
-*(See the **Releases** page for the full changelog.)*
+## Changelog
 
-## Download & Install (Android)
-
-1. Go to the **Releases** section on the right side of this page (or scroll to the bottom on mobile).
-2. Under **Assets**, tap the latest `.apk` file to download it.
-3. Open the downloaded `.apk` on your phone.
-4. If Android prompts you, allow your browser or file manager to **Install unknown apps**, then tap **Install**.
-
-## Updating Later
-
-Export a backup from the **Profile** tab before installing a newer version just to be safe, then install the new `.apk` from **Releases** directly **over** the existing app. Do not uninstall the old version first, or Android will wipe your saved local workouts.
-
-## Note
-
-Source code for this app is kept private. Only compiled Android `.apk` releases are published here.
+See [Releases](https://github.com/YOUR_GITHUB_USER/YOUR_APK_REPO/releases) for full notes on `v1.2.0` and earlier versions.
