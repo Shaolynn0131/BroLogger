@@ -1,6 +1,6 @@
 # BroLogger
 
-Offline-first workout logger for Android. No accounts, no subscriptions, and no cloud sync—your training data stays on your device.
+Offline-first workout logger for Android. No accounts, no subscriptions, and no cloud sync, your training data stays on your device.
 
 ## Download
 - **Latest version:** `v1.4.0`
@@ -28,7 +28,6 @@ Offline-first workout logger for Android. No accounts, no subscriptions, and no 
 - **Warm-Up Set Generator:** Generates Quick (3), Standard (4), or Heavy (5) ramps with bar presets, rounding chips, and per-side plate previews. Tagged `W` to stay excluded from volume, PRs, and analytics.
 - **Plate Calculator:** Visual barbell sleeve breakdown for `kg` and `lbs` with bar presets, quick `±` nudges, and toggleable plates.
 - **Reorder & Replace Exercises:** Move cards up or down (`↑` / `↓`) mid-workout, or swap an exercise in place (pre-filtered to the same muscle group) while keeping card position and targets.
-- **Smart `PREV` Alignment:** Matches warm-ups and working sets separately so inserting warm-ups never shifts your previous numbers.
 
 ### Progress & Analytics
 - **General Progress:** Completed-workout totals (**Volume**, **Duration**, **Workouts**, **Reps**, **PRs**), interactive SVG trend charts (`1m`–`All`), **Per Workout / Per Week** grouping, and tappable recent workouts.
