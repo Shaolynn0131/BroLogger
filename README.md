@@ -6,7 +6,7 @@ No accounts. No subscriptions. No internet required. Your workout data stays on 
 
 ## Download
 
-- **Latest Version:** v1.4.0
+- **Latest Version:** v1.5.0
 - **Platform:** Android (APK)
 - **Price:** Free
 
@@ -63,11 +63,11 @@ Install the new APK over your existing version. Do not uninstall the old version
 
 ## Changelog
 
-### v1.4.0
+### v1.5.0
 
-- Added individual rest timers for each exercise.
-- Added background timer alerts with sound and vibration.
-- Added an option to save workout changes to existing routines.
-- Added workout renaming when finishing a session.
+- Added drag-and-drop exercise reordering. Simply drag exercises into your preferred order.
+- Added a Reorder button to both Active Workouts and the Routine Editor.
+- Improved routine updates. Exercise order changes during a workout are now detected and included when saving changes to a routine.
+- Included minor improvements and bug fixes.
 
 For the full update history, visit [GitHub Releases](https://github.com/Shaolynn0131/BroLogger/releases).
