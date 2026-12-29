@@ -1,51 +1,73 @@
 # BroLogger
 
-Offline-first workout logger for Android. No accounts, no subscriptions, and no cloud sync, your training data stays on your device.
+A **free, offline workout tracker for Android.**
+
+No accounts. No subscriptions. No internet required. Your workout data stays on your device.
 
 ## Download
-- **Latest version:** `v1.4.0`
+
+- **Latest Version:** v1.4.0
 - **Platform:** Android (APK)
-- **Data storage:** 100% local
+- **Price:** Free
 
-### Installing or Updating on Android
+### How to Install
 
-1. Download the `.apk` file from the latest GitHub Release.
-2. Open the downloaded file and allow **Install unknown apps** if prompted.
-3. **Updating from an older version?** Install the new APK *over* the existing app—do not uninstall first, or Android will clear your local workout database.
+1. Download the latest APK from [GitHub Releases](https://github.com/Shaolynn0131/BroLogger/releases).
+2. Open the downloaded APK.
+3. Allow installation from unknown sources if Android asks.
+4. Install and start tracking your workouts!
+
+**Updating the app?**
+
+Install the new APK over your existing version. Do not uninstall the old version, or you will lose your saved workout data.
 
 ## Features
 
-### Active Workout Logging
-- Live session timer, completed set counter, and working volume tracker
-- Workout-level and per-exercise notes
-- Set type badges: Normal, Warm-up (`W`), Drop (`D`), and Failure (`F`)
-- Exact reps or rep range targets (`min–max`) with target and per-set RIR tracking
-- Live PR trophy banner and post-session PR detection (Heaviest Weight, Max Reps, Est. 1RM via Epley formula, and Best Set Volume)
-- **Smart Finish Flow:** Prompts to name unnamed `"Quick Workout"` sessions (with auto-suggested names) and offers to sync mid-workout exercise or target changes back to your saved routine
+### Workout Tracking
+- Track your workouts with a live timer.
+- See your completed sets, reps, and total weight lifted.
+- Add notes to workouts and individual exercises.
+- Mark sets as Normal, Warm-up, Drop Set, or Failure.
+- Set rep targets and track how many reps you have left (RIR).
+- Get notified when you set a new personal record (PR).
+- Rename unfinished workouts when you finish.
+- Save changes made during a workout back to your saved routine.
 
-### Built-In Gym Tools
-- **Per-Exercise Rest Timers & Background Alerts:** Set custom rest durations (`Off`, `Default`, or `15s`–`10min` in 15s steps) per exercise via a wheel picker, saved automatically in SQLite. Native Android notifications play sound and vibrate on time even while the app is in the background.
-- **Warm-Up Set Generator:** Generates Quick (3), Standard (4), or Heavy (5) ramps with bar presets, rounding chips, and per-side plate previews. Tagged `W` to stay excluded from volume, PRs, and analytics.
-- **Plate Calculator:** Visual barbell sleeve breakdown for `kg` and `lbs` with bar presets, quick `±` nudges, and toggleable plates.
-- **Reorder & Replace Exercises:** Move cards up or down (`↑` / `↓`) mid-workout, or swap an exercise in place (pre-filtered to the same muscle group) while keeping card position and targets.
+### Gym Tools
+- **Rest Timer:** Set a different rest time for each exercise. Get sound and vibration alerts even when the app is in the background.
+- **Warm-Up Calculator:** Get suggested warm-up sets based on your working weight.
+- **Plate Calculator:** See which plates to load on each side of the bar.
+- **Exercise Swapping:** Replace or rearrange exercises while working out.
 
-### Progress & Analytics
-- **General Progress:** Completed-workout totals (**Volume**, **Duration**, **Workouts**, **Reps**, **PRs**), interactive SVG trend charts (`1m`–`All`), **Per Workout / Per Week** grouping, and tappable recent workouts.
-- **Exercise Progress & All-Time PRs:** Track **Est. 1RM**, **Max Weight**, **Session Volume**, and **Max Reps** with interactive charts, an Anatomy/History toggle, and full past-session logs.
-- **Body Weight Tracking:** Log weigh-ins with notes and quick date controls, view KPI stats, and track trends over `30D`, `90D`, or `All` time.
-- **Yearly Calendar & Muscle Heatmaps:** Review training consistency at a glance plus front/back primary and secondary muscle coverage maps.
+### Progress Tracking
+- Track your total workouts, sets, reps, volume, duration, and personal records.
+- View charts of your workout progress.
+- Check your progress for individual exercises.
+- View your personal records for weight, reps, and estimated strength.
+- Record your body weight and track changes over time.
+- View your workout history and training calendar.
+- Check which muscle groups you train using muscle maps.
 
-### Routines, Library & Customization
-- **Routines & Folders:** Organize routines into folders, sync mid-workout edits back to saved routines, and create custom exercises on the fly inside the Routine Editor.
-- **Built-In Exercise Library:** Covers 11 muscle groups with sub-categories, form cues, and full custom exercise support.
-- **Themes & Local Settings:** Dynamic light/dark mode, custom accent colors app-wide, `kg`/`lbs` toggle, and global rest timer sound/vibration controls.
+### Routines & Exercises
+- Create and organize your workout routines.
+- Sort routines into folders.
+- Edit routines while working out.
+- Create your own exercises.
+- Browse the built-in exercise library with 11 muscle groups.
+
+### Customization
+- Switch between Light and Dark Mode.
+- Choose your own app colors.
+- Switch between kilograms (kg) and pounds (lbs).
+- Customize rest timer sounds and vibrations.
 
 ## Changelog
 
-### `v1.4.0` Highlights
-- Added **per-exercise rest timers** with a 15s wheel picker (`Off`, `Default`, `15s`–`10min`) remembered automatically per lift
-- Added **background rest timer alerts** (custom sound + vibration) via native Android notifications so alerts fire on time when minimized
-- Added **routine update prompt** on finish to save mid-workout exercise or target edits back to your routine
-- Added **workout rename prompt** with quick suggestions when finishing an unnamed `"Quick Workout"`
+### v1.4.0
 
-See [Releases](https://github.com/Shaolynn0131/BroLogger/releases) for full notes on `v1.4.0`, `v1.3.0`, and earlier versions.
+- Added individual rest timers for each exercise.
+- Added background timer alerts with sound and vibration.
+- Added an option to save workout changes to existing routines.
+- Added workout renaming when finishing a session.
+
+For the full update history, visit [GitHub Releases](https://github.com/Shaolynn0131/BroLogger/releases).
