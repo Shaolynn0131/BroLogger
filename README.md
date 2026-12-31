@@ -63,11 +63,10 @@ Install the new APK over your existing version. Do not uninstall the old version
 
 ## Changelog
 
-### v1.5.0
-
-- Added drag-and-drop exercise reordering. Simply drag exercises into your preferred order.
-- Added a Reorder button to both Active Workouts and the Routine Editor.
-- Improved routine updates. Exercise order changes during a workout are now detected and included when saving changes to a routine.
-- Included minor improvements and bug fixes.
+### v1.6.0
+- **Improved Split Generator:** Fixed the Home / Minimal workout option so it properly includes bodyweight and resistance band exercises.
+- **Better Exercise Selection:** Improved triceps exercise matching so exercises like skullcrushers and overhead extensions appear correctly.
+- **Cleaner Exercise Results:** Removed incomplete or unwanted exercise matches.
+- Included minor bug fixes and general improvements.
 
 For the full update history, visit [GitHub Releases](https://github.com/Shaolynn0131/BroLogger/releases).
