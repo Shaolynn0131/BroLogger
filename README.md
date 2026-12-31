@@ -72,3 +72,8 @@ Install the new APK over your existing version. Do not uninstall the old version
 - Included minor bug fixes and general improvements.
 
 For the full update history, visit [GitHub Releases](https://github.com/Shaolynn0131/BroLogger/releases).
+
+![](https://github.com/Shaolynn0131/BroLogger/blob/main/Screenshot%202026-12-31%20195212.png)
+![](https://github.com/Shaolynn0131/BroLogger/blob/main/Screenshot%202026-12-31%20195220.png)
+![](https://github.com/Shaolynn0131/BroLogger/blob/main/Screenshot%202026-12-31%20195227.png)
+![](https://github.com/Shaolynn0131/BroLogger/blob/main/Screenshot%202026-12-31%20195241.png)
