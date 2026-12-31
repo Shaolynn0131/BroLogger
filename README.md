@@ -1,6 +1,6 @@
 # BroLogger
 
-![https://github.com/Shaolynn0131/BroLogger/blob/main/Screenshot%202026-12-31%20195205.png](.)
+![](https://github.com/Shaolynn0131/BroLogger/blob/main/Screenshot%202026-12-31%20195205.png)
 
 A **free, offline workout tracker for Android.**
 
